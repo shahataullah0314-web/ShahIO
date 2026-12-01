@@ -1,0 +1,23 @@
+{
+  "architecture": "x64",
+  "footerBytes": 64,
+  "payloadOffset": 72704,
+  "payloadBytes": 227192767,
+  "payloadSha256": "ea5c7a4edc087c2217e01ab37775de7aac90019348e86c39321adcb572edc9a7",
+  "payloadFiles": 2451,
+  "uncompressedBytes": 518920100,
+  "installerBytes": 227265535,
+  "installerSha256": "aeca0ef77d2ce849cfcfad4fe6fd3700d97dd2cd56bf70443f381bcb02d16b94",
+  "crcVerified": true,
+  "requiredEntries": [
+    "ShahIOUninstall.exe",
+    "resources/app.asar",
+    "resources/git/cmd/git.exe",
+    "resources/python/python.exe"
+  ],
+  "version": "1.8.1",
+  "file": "ShahIO-Setup-1.8.1-x64.exe",
+  "bootstrapSourceSha256": "b28d92123f998086eed3b4d3be60324ddc1367966a54594ccdbbb2c28e95e91e",
+  "uninstallerSourceSha256": "839a97b615e50d2098a928538648172218e02f6c3114d44460d176f3e6488559",
+  "elapsedSeconds": 29.75
+}
